@@ -77,7 +77,7 @@ class ShuffleOST(Toggle):
 
     (Just a basic music randomizer.)
     (Does not include things like the rhythm games or the Sweet Cap'n Cakes fight.)
-    (Make sure to check the OST Shuffle Options Menu in game!)
+    (Make sure to check out the OST Shuffle Options Menu in game!)
     """
 
     display_name = "Shuffle OST"
