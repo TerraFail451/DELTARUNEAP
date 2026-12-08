@@ -76,11 +76,11 @@ class ShuffleOST(Toggle):
     THE BACKGROUND MUSIC WILL BE UNLIKE HOW YOU RECALL IT.
 
     (Just a basic music randomizer.)
-    (Will likely not include things like the rhythm games or the Sweet Cap'n Cakes fight.)
-    (Also, expect things like multiple soundtracks overlapping. This isn't a bug, it's just how the game is programmed.)
+    (Does not include things like the rhythm games or the Sweet Cap'n Cakes fight.)
+    (Make sure to check the OST Shuffle Options Menu in game!)
     """
 
-    display_name = "[BETA] Shuffle OST"
+    display_name = "Shuffle OST"
     default = 0
 
 
